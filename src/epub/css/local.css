@@ -19,20 +19,3 @@ abbr[epub|type~="se:era"]{
 [epub|type~="z3998:verse"] p > span + br{
 	display: none;
 }
-
-footer{
-	margin-top: 1em;
-	text-align: right;
-}
-
-#chapter-1 footer p:nth-of-type(2){
-	font-size: smaller;
-}
-
-#chapter-1 footer p:first-child span{
-	padding-right: 2.5em;
-}
-
-#chapter-1 footer p:nth-of-type(2) span{
-	padding-left: 3em;
-}
