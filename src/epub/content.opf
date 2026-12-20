@@ -33,58 +33,62 @@
 		<dc:subject id="subject-1">Filial piety--China</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2009124262</meta>
-		<meta property="schema:genre">TAG</meta>
-		<meta property="schema:abstract">ABSTRACT</meta>
+		<meta property="schema:genre">Philosophy</meta>
+		<meta property="schema:abstract">A classical treatise on filial piety presents the virtue as the foundation of personal morality, family relationships, and public order through philosophical dialogue and moral tales.</meta>
 		<dc:description>
-			DESCRIPTION
+			&lt;p&gt;Traditionally attributed to &lt;a href=&quot;https://standardebooks.org/ebooks/confucius&quot;&gt;Confucius&lt;/a&gt;, &lt;i&gt;The Book of Filial Duty&lt;/i&gt; (the &lt;i&gt;Hsiao Ching&lt;/i&gt;) presents filial piety as the basis of virtue and social order. The opening dialogue explains how duties to parents extend from the family to the state. The book then gathers twenty-four stories from Chinese history and legend that illustrate devotion to parents. This translation by Ivan Chên was published in 1908 in the Wisdom of the East series, with an introduction by L. Cranmer-Byng.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/75878</dc:source>
-		<dc:source>PAGE_SCANS_URL</dc:source>
-		<meta property="schema:wordCount">WORD_COUNT</meta>
-		<meta property="schema:educationalLevel">READING_EASE</meta>
-		<link href="EBOOK_WIKI_URL" rel="schema:sameAs"/>
+		<dc:source>https://archive.org/details/bookfilialduty00conf</dc:source>
+		<meta property="schema:wordCount">12077</meta>
+		<meta property="schema:educationalLevel">65.25</meta>
+		<link href="https://en.wikipedia.org/wiki/Classic_of_Filial_Piety" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
 		<link href="https://github.com/standardebooks/confucius_zengzi_the-book-of-filial-duty_ivan-chen" refines="#vcs-repository" rel="schema:codeRepository"/>
 		<dc:creator id="author-1">Confucius</dc:creator>
-		<meta property="file-as" refines="#author-1">CONTRIBUTOR_SORT</meta>
-		<meta property="schema:alternateName" refines="#author-1">CONTRIBUTOR_FULL_NAME</meta>
+		<meta property="file-as" refines="#author-1">Confucius</meta>
+		<meta property="schema:alternateName" refines="#author-1">Kong Qiu</meta>
 		<link href="https://en.wikipedia.org/wiki/Confucius" refines="#author-1" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n80050515.html" refines="#author-1" rel="schema:sameAs"/>
 		<meta property="role" refines="#author-1" scheme="marc:relators">aut</meta>
 		<dc:creator id="author-2">Zengzi</dc:creator>
-		<meta property="file-as" refines="#author-2">CONTRIBUTOR_SORT</meta>
-		<meta property="schema:alternateName" refines="#author-2">CONTRIBUTOR_FULL_NAME</meta>
+		<meta property="file-as" refines="#author-2">Zengzi</meta>
+		<meta property="schema:alternateName" refines="#author-2">Zeng Shen</meta>
 		<link href="https://en.wikipedia.org/wiki/Zengzi" refines="#author-2" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n81090571.html" refines="#author-2" rel="schema:sameAs"/>
 		<meta property="role" refines="#author-2" scheme="marc:relators">aut</meta>
 		<dc:contributor id="translator">Ivan Chên</dc:contributor>
 		<meta property="file-as" refines="#translator">Chên, Ivan</meta>
-		<meta property="schema:alternateName" refines="#translator">CONTRIBUTOR_FULL_NAME</meta>
-		<link href="CONTRIBUTOR_WIKI_URL" refines="#translator" rel="schema:sameAs"/>
-		<link href="CONTRIBUTOR_NACOAF_URI" refines="#translator" rel="schema:sameAs"/>
+		<meta property="schema:alternateName" refines="#translator">Ivan Chen</meta>
 		<meta property="role" refines="#translator" scheme="marc:relators">trl</meta>
-		<dc:contributor id="artist">COVER_ARTIST_NAME</dc:contributor>
-		<meta property="file-as" refines="#artist">COVER_ARTIST_SORT</meta>
-		<link href="COVER_ARTIST_WIKI_URL" refines="#artist" rel="schema:sameAs"/>
-		<link href="COVER_ARTIST_NACOAF_URI" refines="#artist" rel="schema:sameAs"/>
+		<dc:contributor id="editor-1">L. Cranmer-Byng</dc:contributor>
+		<meta property="file-as" refines="#editor-1">Cranmer-Byng, Launcelot Alfred</meta>
+		<meta property="schema:alternateName" refines="#editor-1">Launcelot Alfred Cranmer-Byng</meta>
+		<link href="https://en.wikipedia.org/wiki/Launcelot_Cranmer-Byng" refines="#editor-1" rel="schema:sameAs"/>
+		<link href="https://id.loc.gov/authorities/names/n85225065.html" refines="#editor-1" rel="schema:sameAs"/>
+		<meta property="role" refines="#editor-1" scheme="marc:relators">edt</meta>
+		<meta property="role" refines="#editor-1" scheme="marc:relators">win</meta>
+		<dc:contributor id="editor-2">S. A. Kapadia</dc:contributor>
+		<meta property="file-as" refines="#editor-2">Kapadia, S. A.</meta>
+		<meta property="role" refines="#editor-2" scheme="marc:relators">edt</meta>
+		<dc:contributor id="artist">Ruth Payne Burgess</dc:contributor>
+		<meta property="file-as" refines="#artist">Burgess, Ruth Payne</meta>
+		<link href="https://standardebooks.org/artworks/ruth-payne-burgess" refines="#artist" rel="schema:url"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">TRANSCRIBER_1_NAME</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">TRANSCRIBER_1_SORT</meta>
-		<link href="TRANSCRIBER_1_URL" refines="#transcriber-1" rel="schema:url"/>
+		<dc:contributor id="transcriber-1">Bob Taylor</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Taylor, Bob</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-2">TRANSCRIBER_2_NAME</dc:contributor>
-		<meta property="file-as" refines="#transcriber-2">TRANSCRIBER_2_SORT</meta>
-		<link href="TRANSCRIBER_2_URL" refines="#transcriber-2" rel="schema:url"/>
+		<dc:contributor id="transcriber-2">The Online Distributed Proofreading Team</dc:contributor>
+		<meta property="file-as" refines="#transcriber-2">Online Distributed Proofreading Team, The</meta>
 		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-3">Distributed Proofreaders</dc:contributor>
 		<meta property="file-as" refines="#transcriber-3">Distributed Proofreaders</meta>
 		<link href="https://www.pgdp.net/" refines="#transcriber-3" rel="schema:url"/>
 		<meta property="role" refines="#transcriber-3" scheme="marc:relators">trc</meta>
-		<dc:contributor id="producer-1">PRODUCER_NAME</dc:contributor>
-		<meta property="file-as" refines="#producer-1">PRODUCER_SORT</meta>
-		<link href="PRODUCER_URL" refines="#producer-1" rel="schema:url"/>
+		<dc:contributor id="producer-1">Elijah Reid</dc:contributor>
+		<meta property="file-as" refines="#producer-1">Reid, Elijah</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">cov</meta>
