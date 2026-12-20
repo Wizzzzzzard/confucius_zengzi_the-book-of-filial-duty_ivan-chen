@@ -36,12 +36,12 @@
 		<meta property="schema:genre">Philosophy</meta>
 		<meta property="schema:abstract">A classical treatise on filial piety presents the virtue as the foundation of personal morality, family relationships, and public order through philosophical dialogue and moral tales.</meta>
 		<dc:description>
-			&lt;p&gt;Traditionally attributed to &lt;a href=&quot;https://standardebooks.org/ebooks/confucius&quot;&gt;Confucius&lt;/a&gt;, &lt;i&gt;The Book of Filial Duty&lt;/i&gt; (the &lt;i&gt;Hsiao Ching&lt;/i&gt;) presents filial piety as the basis of virtue and social order. The opening dialogue explains how duties to parents extend from the family to the state. The book then gathers twenty-four stories from Chinese history and legend that illustrate devotion to parents. This translation by Ivan Chên was published in 1908 in the Wisdom of the East series, with an introduction by L. Cranmer-Byng.&lt;/p&gt;
+			&lt;p&gt;Traditionally attributed to &lt;a href="https://standardebooks.org/ebooks/confucius"&gt;Confucius&lt;/a&gt;, &lt;i&gt;The Book of Filial Duty&lt;/i&gt; (the &lt;i&gt;Hsiao Ching&lt;/i&gt;) presents filial piety as the basis of virtue and social order. The opening dialogue explains how duties to parents extend from the family to the state. The book then gathers twenty-four stories from Chinese history and legend that illustrate devotion to parents. This translation by Ivan Chên was published in 1908 in the Wisdom of the East series, with an introduction by L. Cranmer-Byng.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/75878</dc:source>
 		<dc:source>https://archive.org/details/bookfilialduty00conf</dc:source>
-		<meta property="schema:wordCount">12077</meta>
+		<meta property="schema:wordCount">12076</meta>
 		<meta property="schema:educationalLevel">65.25</meta>
 		<link href="https://en.wikipedia.org/wiki/Classic_of_Filial_Piety" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
@@ -62,6 +62,7 @@
 		<dc:contributor id="translator">Ivan Chên</dc:contributor>
 		<meta property="file-as" refines="#translator">Chên, Ivan</meta>
 		<meta property="schema:alternateName" refines="#translator">Ivan Chen</meta>
+		<meta property="role" refines="#translator" scheme="marc:relators">ann</meta>
 		<meta property="role" refines="#translator" scheme="marc:relators">trl</meta>
 		<dc:contributor id="editor-1">L. Cranmer-Byng</dc:contributor>
 		<meta property="file-as" refines="#editor-1">Cranmer-Byng, Launcelot Alfred</meta>
@@ -151,12 +152,14 @@
 		<item href="text/chapter-48.xhtml" id="chapter-48.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/colophon.xhtml" id="colophon.xhtml" media-type="application/xhtml+xml" properties="svg"/>
 		<item href="text/endnotes.xhtml" id="endnotes.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/halftitlepage.xhtml" id="halftitlepage.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/imprint.xhtml" id="imprint.xhtml" media-type="application/xhtml+xml" properties="svg"/>
 		<item href="text/titlepage.xhtml" id="titlepage.xhtml" media-type="application/xhtml+xml" properties="svg"/>
 		<item href="text/uncopyright.xhtml" id="uncopyright.xhtml" media-type="application/xhtml+xml"/>
 		<item href="toc.xhtml" id="toc.xhtml" media-type="application/xhtml+xml" properties="nav"/>
 	</manifest>
 	<spine>
+		<itemref idref="halftitlepage.xhtml"/>
 		<itemref idref="titlepage.xhtml"/>
 		<itemref idref="imprint.xhtml"/>
 		<itemref idref="chapter-1.xhtml"/>
